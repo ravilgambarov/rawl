@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematch | Discover Movies</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">▣ CINEMATCH</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="movie.html">Movies</a>
+      <a href="favorites.html">Favorites</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">✦ THE SPOTLIGHT</span>
+      <h1>Dune: Part<br>Two</h1>
+      <p class="meta">2024 &nbsp; | &nbsp; Sci-Fi / Adventure &nbsp; | &nbsp; ★ 8.5</p>
+      <p class="description">
+        Paul Atreides unites with Chani and the Fremen
+        while seeking revenge against those who destroyed
+        his family.
+      </p>
+      <a href="movie.html?id=1" class="btn">View Details →</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">EXPLORE THE CINEMA</span>
+        <h2>Popular Movies</h2>
+      </div>
+      <div class="filters">
+        <input id="searchInput" type="search"
+          placeholder="Search movies...">
+        <select id="genreFilter">
+          <option value="all">All Genres</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Action">Action</option>
+          <option value="Drama">Drama</option>
+          <option value="Thriller">Thriller</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="movieGrid" class="movie-grid"></div>
+  </main>
+
+  <footer>▣ CINEMATCH <span>Find your next favorite film.</span></footer>
+  <script src="script/script.js"></script>
+</body>
+</html>
